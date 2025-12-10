@@ -1,0 +1,24 @@
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'com.uhf.x6'
+    compileSdkVersion 33
+
+    defaultConfig {
+        minSdkVersion 21
+        targetSdkVersion 33
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'com.facebook.react:react-native:+'
+    // Include vendor SDK jars placed in android/libs
+    implementation files('libs/uhfr_v1.9.3.jar')
+    implementation files('libs/ModuleAPI_J.jar')
+    implementation files('libs/jxl.jar')
+}

@@ -1,0 +1,19 @@
+{
+  "name": "react-native-uhf-x6",
+  "version": "0.1.0",
+  "description": "React Native bridge for UHF X6 reader (UHFRManager wrapper)",
+  "main": "index.js",
+  "keywords": [
+    "react-native",
+    "uhf",
+    "uhf-reader",
+    "uhfrmanager"
+  ],
+  "peerDependencies": {
+    "react-native": "*"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "react-native-uhf-x6": "^0.1.0"
+  }
+}
